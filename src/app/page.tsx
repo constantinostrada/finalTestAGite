@@ -19,21 +19,16 @@ export default function Home() {
           </div>
         </div>
         <div className="actions">
-          <a
-            href="/api/hello"
-            className="button"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Test API Route
+          <a href="/products" className="button">
+            📦 Gestión de Productos
           </a>
           <a
-            href="https://nextjs.org/docs"
+            href="/api/hello"
             className="button secondary"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Read Docs
+            Test API Route
           </a>
         </div>
       </div>
